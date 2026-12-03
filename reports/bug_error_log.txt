@@ -1,0 +1,1 @@
+I encountered a strange error 500 on the dashboard. This needs investigation.

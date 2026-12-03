@@ -1,0 +1,7 @@
+filename,classification,status
+bug_crash.txt,BUG,SUCCESS
+question_login.txt,QUESTION,SUCCESS
+feature_suggest_charts.txt,PETITION,SUCCESS
+question_interface.txt,QUESTION,SUCCESS
+bug_error_log.txt,BUG,SUCCESS
+other_file.txt,QUESTION,SUCCESS
