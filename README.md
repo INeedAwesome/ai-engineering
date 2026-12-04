@@ -1,8 +1,9 @@
-# Group 9 - Ollama
-GPU: RX 9060 XT 8 GB 
+# Group 9 - Assigment 3 reflections
+Vår första prompt var inte den bästa men den genererade dock mock-filerna med frågor, buggar, eller förfrågningar, sedan gjorde den sitt jobb med att klassificera dem. Dock gjorde den inte det med hjälp av AI, vilket var frågan, men som vi missade i första prompten. 
 
-When running the program several times, it always gave an OK. Nothing failed, except in the beginning when the program wasn't fully developed yet.
+Efter en redigering av prompten, så gjorde den hela programmet åt oss, men skippade dock skapandet av rapporterna. Men de fanns kvar som ett resultat av första programmet. Sedan bytte vi över LLM’en till gemma4. Under körningen gick allt fint och den klassificerade alla rapporter till en strukturerad CSV fil.  
 
-The tests will not necessarily give us the same result each time. This is because the LLM is non-deterministic. Both the model and the judge is running "gemma4", which can and will generate different answers and evaluations each run.
+Det hela fungerade väldigt bra och vi lärde oss att en bra första prompt ger dig bättre chanser till bättre svar. I första prompten kunde den inte gå ut på internet och hitta tutorialLLM repositoriet, alltså visste den inte att en AI modell skulle klassificera rapporterna, då behövde vi anpassa oss till den. 
 
-We can not automatically know whether the model being tested or the judge failed, because the judge could've made an incorrect evaluation, or the prompt wasn't clear enough so the judge missunderstood the expected answer.
+I den första chatten med den dåliga prompten så bad vi LLM’en redigera koden men det ville den inte. Det gick ca en minut innan vi skickade samma prompt igen (se bild), vilket resulterade i inget. Därefter skapade vi helt enkelt en ny chatt som vi byggde en ny och förbättrad prompt. I detta fall skulle vi påstå att denna modell (gemma4) var opålitlig. 
+![bild](/screenshots/Screenshot_20261204_122618.png)
